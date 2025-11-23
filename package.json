@@ -1,0 +1,16 @@
+{
+  "name": "aprendiendo_express",
+  "version": "1.0.0",
+  "description": "Aprendiendo a usar Express",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Camilo Perez",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "Express": "^3.0.1"
+  }
+}
